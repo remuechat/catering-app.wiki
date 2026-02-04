@@ -1,0 +1,2 @@
+# Backend Documentation
+This serves as our backend documentation! It's written in ASP.NET Core, which means you don't have to import functions anymore. Instead, you interact with it in HTTP requests, which makes integration from the frontend side seamless. To cut it short, here are the 
