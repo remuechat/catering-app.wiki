@@ -1,0 +1,1 @@
+Hi, there! This contains a detailed explanation of our application stack. If you feel lost, feel free to consult with LLMs such as ChatGPT, Deepseek or Gemini to have you a productivity boost in our app project. 
