@@ -4,7 +4,7 @@ This is our GitHub repository: https://github.com/remuechat/catering-app
 ***
 # Welcome to our Codebase! 
 Feel free to use this guide to get acquainted with our project!
-AUTHOR | Rav @ February 2, 2026
+AUTHOR | Rav @ February 10, 2026
 ***
 
 ## PART 1. Setup process
@@ -16,7 +16,7 @@ In order to start coding, you have to access the project in Visual Studio. If yo
 To do that, open our GitHub repository and click the button indicated "<> CODE" then click the "Open in Visual Studio" dropbox button. This will automatically copy the repository to your Visual Studio application without further setup. 
 
 
-### PART 1.2
+### PART 1.1
 IF you encounter errors while setting up using PART 1.0, then you copy the "HTTPs URL" from "<> Code" instead. 
 <img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/d5feafec-cd8a-4b54-8bf2-234a4f5c01f4" />
 
