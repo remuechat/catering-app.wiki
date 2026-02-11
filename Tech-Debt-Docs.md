@@ -8,6 +8,8 @@
 
 ## Backend Debt
 * @Services | Add configurations for modelBuild.Entity() of relationships later on. 
+* @Services | RBAC configuration 
+* @Services | DB Salting & emailing service
 * @Domain | Generate services for receipt calculations 
 
 ## Cloud debt
