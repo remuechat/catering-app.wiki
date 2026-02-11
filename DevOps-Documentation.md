@@ -1,5 +1,4 @@
 This is our GitHub repository: https://github.com/remuechat/catering-app
-<img width="1365" height="744" alt="image" src="https://github.com/user-attachments/assets/a23487e1-ce40-49b1-a8eb-368ba342c69a" />
 
 ***
 # Welcome to our Codebase! 
